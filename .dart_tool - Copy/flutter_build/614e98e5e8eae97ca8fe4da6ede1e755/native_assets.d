@@ -1,0 +1,1 @@
+ C:\\Users\\codewithdr\\Documents\\flutter_project\\doc_appointment\\.dart_tool\\flutter_build\\614e98e5e8eae97ca8fe4da6ede1e755\\native_assets.yaml: 
